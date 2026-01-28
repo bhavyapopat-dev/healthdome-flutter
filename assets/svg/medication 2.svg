@@ -1,0 +1,39 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Drug Medication Shapes" clip-path="url(#clip0_148_1802)">
+<g id="Polygon" filter="url(#filter0_d_148_1802)">
+<path d="M23.25 5.68301C23.7141 5.41506 24.2859 5.41506 24.75 5.68301L39.488 14.192C39.9521 14.4599 40.238 14.9551 40.238 15.491V32.509C40.238 33.0449 39.9521 33.5401 39.488 33.808L24.75 42.317C24.2859 42.5849 23.7141 42.5849 23.25 42.317L8.51202 33.808C8.04792 33.5401 7.76202 33.0449 7.76202 32.509V15.491C7.76202 14.9551 8.04792 14.4599 8.51202 14.192L23.25 5.68301Z" fill="#F3F4F6"/>
+<path d="M23.25 5.68301C23.7141 5.41506 24.2859 5.41506 24.75 5.68301L39.488 14.192C39.9521 14.4599 40.238 14.9551 40.238 15.491V32.509C40.238 33.0449 39.9521 33.5401 39.488 33.808L24.75 42.317C24.2859 42.5849 23.7141 42.5849 23.25 42.317L8.51202 33.808C8.04792 33.5401 7.76202 33.0449 7.76202 32.509V15.491C7.76202 14.9551 8.04792 14.4599 8.51202 14.192L23.25 5.68301Z" stroke="#9CA3AF" stroke-linejoin="round"/>
+</g>
+<g id="Vector" filter="url(#filter1_d_148_1802)">
+<path d="M24 5.25L24 42.75" stroke="#9CA3AF" stroke-linejoin="round"/>
+</g>
+<path id="Subtract" opacity="0.08" d="M24 42.5178C24.259 42.5178 24.5179 42.4508 24.75 42.3169L39.488 33.8079C39.9521 33.5399 40.238 33.0448 40.238 32.5089V15.4909C40.238 14.955 39.9521 14.4598 39.488 14.1919L24.75 5.6829C24.5179 5.54892 24.259 5.48193 24 5.48193V42.5178Z" fill="url(#paint0_linear_148_1802)" stroke="#9CA3AF" stroke-linejoin="round"/>
+</g>
+<defs>
+<filter id="filter0_d_148_1802" x="-4.73804" y="-1.01807" width="57.4761" height="62.0361" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="6"/>
+<feGaussianBlur stdDeviation="6"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0117647 0 0 0 0 0.027451 0 0 0 0 0.0705882 0 0 0 0.05 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_148_1802"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_148_1802" result="shape"/>
+</filter>
+<filter id="filter1_d_148_1802" x="11.5" y="-0.75" width="25" height="61.5" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="6"/>
+<feGaussianBlur stdDeviation="6"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0117647 0 0 0 0 0.027451 0 0 0 0 0.0705882 0 0 0 0.05 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_148_1802"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_148_1802" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_148_1802" x1="32.119" y1="5.48193" x2="32.119" y2="42.5178" gradientUnits="userSpaceOnUse">
+<stop stop-color="#030712"/>
+<stop offset="1" stop-color="#030712" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="clip0_148_1802">
+<rect width="48" height="48" fill="white"/>
+</clipPath>
+</defs>
+</svg>
